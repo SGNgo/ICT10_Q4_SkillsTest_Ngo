@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+     <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> Skills Test </title>
+    <py-config>
+        packages = ['numpy', 'matplotlib']
+    </py-config>
+    <link rel="stylesheet" href="https://pyscript.net/releases/2025.3.1/core.css">
+    <script type="module" src="https://pyscript.net/releases/2025.3.1/core.js"></script>
+</head>
+
+<style>
+    body {
+        font-family: 'Segoe UI', sans-serif;
+        background-color: lightblue;
+        padding: 40px;
+        text-align: center;
+    }
+
+    h1 {
+        color: black;
+    }
+
+    input {
+        margin: 5px;
+        padding: 8px;
+    }
+
+    button {
+        padding: 10px;
+        background-color: navy;
+        color: white;
+        border: none;
+        cursor: pointer;
+    }
+
+    #output {
+        margin-top: 20px;
+        font-size: 18px;
+        background-color: white;
+        padding: 15px;
+        border-radius: 10px;
+    }
+
+    select, input {
+    padding: 10px;
+    font-size: 16px;
+    width: 180px;
+    margin: 5px;
+    border-radius: 5px;
+    }
+</style>
+
+<body>
+    <h1>📊 Attendance Tracker: 10-Sapphire</h1>
+
+    <h3>Select Day & Enter Absences</h3>
+
+    <div style="margin: 15px;">
+    <select id="day">
+        <option value="0">Monday</option>
+        <option value="1">Tuesday</option>
+        <option value="2">Wednesday</option>
+        <option value="3">Thursday</option>
+        <option value="4">Friday</option>
+    </select>
+
+    <input type="number" id="absences" placeholder="Absences">
+    </div>
+
+    <br>
+
+    <input type="button" py-click="generate_graph" value="Submit">
+    <input type="button" py-click="reset_graph" value="Reset">
+
+    <div id="output"></div>
+
+    <py-script src="main.py"></py-script>
+</body>
+
+<footer> Seth Ngo | 10-Sapphire </footer>
+</html>
